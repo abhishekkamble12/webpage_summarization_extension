@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Q&A Assistant",
+  "version": "1.0",
+  "description": "Answers questions about the current page using Gemini API",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "image.png"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
